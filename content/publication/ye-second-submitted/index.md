@@ -5,17 +5,18 @@ title: 'A Second-Sphere Threonine Residue Directs Iron-oxygen Species in a Fe(II
 subtitle: ''
 summary: ''
 authors:
-- N. Ye
-- A. Del Rio Flores
+- Naike Ye
+- Antonio Del Rio Flores
 - kastner
-- K. R. Miller-Brown
+- Kelsey R. Miller-Brown
+- Jared C. Paris
 - admin
-- W. Zhang
-- C. L. Drennan
+- Wenjun Zhang
+- Catherine L. Drennan
 
 tags: []
 categories: []
-date: '2026-06-01'
+date: '2026-11-16'
 lastmod: 
 featured: false
 draft: false
@@ -40,7 +41,7 @@ publication_types:
 abstract: ''
 publication: '*submitted*'
 #doi: 10.1021/jacs.2c11858
-#links:
-#- name: arXiv
-#  url: https://arxiv.org/abs/2507.19799
+links:
+- name: bioRxiv
+  url: https://www.biorxiv.org/content/10.64898/2026.10.26.761392v2
 ---

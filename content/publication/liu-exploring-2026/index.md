@@ -1,19 +1,19 @@
 ---
 # Documentation: https://wowchemy.com/docs/managing-content/
 
-title: 'Exploring Transition Metal Complexes with Large Language Models'
+title: 'Exploring transition metal complexes with large language models'
 subtitle: ''
 summary: ''
 authors:
 - Yunsheng Liu
 - jwt
-- Joseph Cavanagh 
+- Joseph M. Cavanagh 
 - Kunyang Sun 
-- Andrew Smith
+- Andrew L. Smith
 - Chung-Yueh Yuan
 - rolan701
 - Paul A. Graggs 
-- F. Dean Toste 
+- Dean Toste 
 - admin
 - Teresa Head-Gordon
 
@@ -21,7 +21,7 @@ authors:
 
 tags: []
 categories: []
-date: '2026-09-09'
+date: '2026-11-11'
 lastmod: 
 featured: false
 draft: false
@@ -44,10 +44,13 @@ publishDate:
 publication_types:
 - '2'
 abstract: 'Here we use a large language model for the exploration of chemical space of transition metal complexes (TMCs), fine-tuning the open-source Llama-3.2-1B model with a variation of the SMILES string representation tailored for coordination chemistry. We identify several key molecular properties that are critical to produce valid TMCs which we use for prompt engineering, creating TMC-Llama models that generate unique, novel, and structurally validated TMCs at high success rates, and exceeding the performance of both standard benchmarks as well as state-of-the-art generative methods in the literature. We use the pydentate workflow, Density Functional Theory calculations, and other benchmark metrics to show that the TMC-Llama model generates new TMC chemistries that are physically realistic, synthetically plausible, and geometrically consistent with large datasets of known experimental TMCs. Our study lays the groundwork for future TMC-Llama generative model applications to discover new TMCs for functional materials for catalysis, photochemistry, medicine, and sustainability technologies.'
-publication: '*Chem. Sci.*, **in press**'
+publication: '*Chem. Sci.*, **17**, 20971--20986 (2026)'
 doi: 10.1039/D6SC00436A
 url_pdf: https://pubs.rsc.org/sc/article-pdf/doi/10.1039/D6SC00436A/13774141/d6sc00436a.pdf
 links:
 - name: ChemRxiv
   url: https://doi.org/10.26434/chemrxiv-2025-hm3zb
+- icon: lock-open
+  icon_pack: fas
+  url: https://pubs.rsc.org/sc/article-pdf/17/43/20971/15070991/d6sc00436a.pdf
 ---

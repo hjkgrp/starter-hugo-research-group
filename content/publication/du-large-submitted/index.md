@@ -5,19 +5,19 @@ title: 'Large Language Models are Catalyzing Chemistry Education'
 subtitle: ''
 summary: ''
 authors:
-- Y. Du
+- Yuanqi Du
 - crduan
-- A.M. Bran
-- A. Sotnikova
-- AY. Qu
+- Andres M. Bran
+- Anna Sotnikova
+- Yi Qu
 - admin
-- A. Bosselut
-- J. Hu
-- P. Schwaller
+- Antoine Bosselut
+- Jinja Xu
+- Phillippe Schwaller
 
 tags: []
 categories: []
-date: '2024-05-15'
+date: '2024-06-24'
 lastmod: 
 featured: false
 draft: false
@@ -43,6 +43,6 @@ abstract:
 publication: '*submitted*'
 #doi: 10.1021/jacs.2c11858
 links:
-#- name: ChemRxiv
-#  url: https://chemrxiv.org/engage/chemrxiv/article-details/66382d3c91aefa6ce1408a72
+- name: ChemRxiv
+  url: https://chemrxiv.org/doi/full/10.26434/chemrxiv-2024-h722v
 ---
