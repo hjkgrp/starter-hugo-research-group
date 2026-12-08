@@ -1,31 +1,31 @@
 ---
 # Documentation: https://wowchemy.com/docs/managing-content/
 
-title: 'Late-Stage Fluorosulfurylation using Sulfuryl Fluoride Bound within a Metal–Organic Framework' 
+title: 'Anisotropic Electrical Conductivity in Close-Packed Two-Dimensional Polyaramids' 
 subtitle: ''
 summary: ''
 authors:
-- Emily E. Stacy
-- Paige L. Burch
-- Joharimanitra Randrianandraina
-- Marissa A. Fontaine
-- Mary C. Eaton
-- Jaehwan Kim
-- Lida Aeindartehran
-- akash98
-- Miguel I. Gonzalez
+- Zitang Wei
+- Byung Ha Kang
+- ohch
+- Amanda Cheng
+- Yile Jiang
+- Yong Zhang
+- Cody L. Ritt
+- Shahab Amirabadi
+- Xiaoyi Wang
+- Sungyun Yang
+- Sanjay S. Garimella
+- Hohyung Kang
 - admin
-- Tomče Runčevski
-- Mikail E. Abbasov
-- Jung-Hoon Lee
-- Phillip J. Milner
+- Michael S. Strano
 
 tags: []
 categories: []
-date: '2026-10-01'
+date: '2026-10-25'
 lastmod: 
 featured: false
-draft: false
+draft: true
 
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder.
@@ -43,11 +43,11 @@ image:
 projects: []
 publishDate: 
 publication_types:
-- '2'
+- '3'
 abstract: ''
-publication: '*J. Am. Chem. Soc.*, **in press**'
-#doi: 10.1039/D5DD00524H
+publication: '*submitted*'
+#doi: 10.1021/jacs.2c11858
 links:
 - name: ChemRxiv
-  url: https://doi.org/10.26434/chemrxiv.10001526/v1
+  url: https://chemrxiv.org/doi/full/10.26434/chemrxiv.15011010/v1
 ---
