@@ -64,7 +64,7 @@ show_date: false
 | [Grace Li](/author/grace-li)                                        |  UROP | MIT CSE SB expected ‘25                                                                                                |
 | [Taekgi Li](/author/taekgi-li)                                      |  VS   | Master's student at Pusan National University                                                                          |
 | [Sean Lin](/author/sean-lin)                                        |  SS   | Troy H.S. ‘19 and now Masters student in AeroAstro at Stanford                                                         |
-| [Fang Liu](/author/fang-liu)                                        |  PD   | [Assistant Professor at Emory University](https://flgroup.emorychem.science/)                                          |
+| [Fang Liu](/author/fang-liu)                                        |  PD   | [Associate Professor at Emory University](https://flgroup.emorychem.science/)                                          |
 | [Mingjie Liu](/author/mingjie-liu)                                  |  PD   | [Assistant Professor at the University of Florida](https://liu.chem.ufl.edu/)                                          |
 | [Fangzi Liu](/author/fangzi-liu/)                                   |  VS   | Graduate Student at ShanghaiTech University                                                                            |
 | Yusu Liu                                                            |  GS   | Quantitative Researcher at Citadel                                                                                     |
